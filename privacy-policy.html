@@ -24,7 +24,7 @@
 
 <h2>In short</h2>
 <ul>
-<li>In single-player, and in the Demo, your saves stay on your headset. The full game asks your store whether your account owns it.</li>
+<li>In single-player, and in the Demo, your saves stay on your headset. On Meta Quest and PICO, the full game asks the store whether your account owns it.</li>
 <li>When you play with other people (full game only), the game collects your store account's <strong>user ID</strong> and <strong>username</strong>. They are used to confirm who you are and to show your name to the people you play with.</li>
 <li>That data goes to Epic Games, which runs the online service the game uses, and to the host and players of the sessions you join. It is never sold and never used for advertising, analytics or tracking.</li>
 <li>You can have your data deleted at any time: see <a href="#delete">How to delete your data</a>.</li>
@@ -36,7 +36,7 @@
 <tr><th>Data</th><th>When</th><th>How it is used</th></tr>
 <tr>
 <td><strong>Store account user ID</strong>, with a one-time proof that it is yours. On Meta Quest this is your Meta user ID (Meta's "User ID" platform feature). On PICO it is your PICO user ID.</td>
-<td>When you host a world, join one or look up a join code</td>
+<td>When you host a world, join one, look up a join code, or open the Multiplayer page while it lists servers you have saved or joined before</td>
 <td>To confirm that each player is a real store account, so that hosts can keep unknown copies of the game out; to recognise you when you return to a world; and to let other players block you or a host remove you.</td>
 </tr>
 <tr>
@@ -46,7 +46,7 @@
 </tr>
 <tr>
 <td><strong>Player identifier</strong>. Epic Online Services creates an identifier for your store account that is the same each time you play. It is not an Epic Games account. If your store account cannot be used, an anonymous identifier is created for your headset instead.</td>
-<td>When you host a world, join one or look up a join code</td>
+<td>When you host a world, join one, look up a join code, or open the Multiplayer page while it lists servers you have saved or joined before</td>
 <td>To sign you in to the online service, to recognise you when you return to a world, and to make blocking work.</td>
 </tr>
 <tr>
@@ -81,16 +81,16 @@
 <p>The Demo has no multiplayer, no network access and does not use the microphone or your store account. Nothing in the table above applies to it.</p>
 
 <h3>Kept on your headset</h3>
-<p>Your worlds, characters, creatures, settings and progress are saved on your headset. So are your list of blocked players (an identifier for each, and the name they had), the servers you have marked as favourites or joined recently, and the game's sign-in with the online service. If the VoxelMon Demo is installed on the same headset when you first start the full game, the full game copies the Demo's save so your progress carries over; this happens on your headset and nothing is sent anywhere.</p>
+<p>Your worlds, characters, creatures, settings and progress are saved on your headset. So are your list of blocked players (an identifier for each, and the name they had), the servers you have marked as favourites or joined recently (their join codes, names and icons), and the game's sign-in with the online service. If the VoxelMon Demo is installed on the same headset when you first start the full game, the full game copies the Demo's save so your progress carries over; this happens on your headset and nothing is sent anywhere.</p>
 
 <h3>Other platform services</h3>
-<p>On Steam, the game reads your headset model from Steam to choose its default graphics settings, and tells Steam which graphics setting and render resolution it is using. On headsets with eye tracking, your gaze direction is used on the headset only to draw the part of the picture you are looking at more sharply; it is not stored and never leaves the headset.</p>
+<p>On Steam, the game reads your headset model from Steam to choose its default graphics settings, and tells Steam which graphics setting and render resolution it is using. On the Steam Frame, your gaze direction is used on the headset only to draw the part of the picture you are looking at more sharply; it is not stored and never leaves the headset.</p>
 
 <h2>Who receives your data</h2>
 <ul>
 <li><strong>Epic Games, Inc.</strong> The game uses Epic Online Services to confirm each player's account, to find a host from its join code and to connect players over the internet. Epic receives your store account user ID with its one-time proof, your username, your IP address, your join code while you host, and the service diagnostics above. On PICO, the proof is a sign-in token from PICO that also holds the web address of your PICO profile picture; the game does not use it. Epic checks the proof with Meta or PICO and keeps the player identifier it creates for you, together with your store account user ID, the username the game gave it and the time you last signed in. Where two headsets cannot connect directly, game data and voice pass through Epic's relay servers, encrypted, and are not stored. Epic processes this data on our behalf as a service provider, and may do so in the United States and in other countries where it or its service providers operate. Epic's privacy policy: <a href="https://www.epicgames.com/site/privacy-policy">https://www.epicgames.com/site/privacy-policy</a></li>
-<li><strong>The other players in your session.</strong> They see your username, your character and what it does, and hear your voice if you use voice chat. If two players in a session have the same name, a four-digit number made from each player's identifier is shown after it. Their headsets also receive your player identifier, so that blocking works, and learn your IP address where the headsets connect directly, as in any direct connection. Nothing about you is shown to anyone outside the session.</li>
-<li><strong>The host of a world you join.</strong> A session runs on the host's device: another player's headset, or a dedicated server that a player or community runs on their own computer. We do not run game servers, and we have no access to them. The host's world keeps your character's progress in that world (what it owns, its creatures and where it was) under your player identifier, so that it is there when you come back. On a dedicated server, the owner and any add-ons the owner has installed can also see your username, your player identifier and which store your account is from. A host can remove you from a session, and a host or a player who blocks you keeps your identifier and the name you had in a block list on their own device.</li>
+<li><strong>The other players in your session.</strong> They see your username, your character and what it does, and hear your voice if you use voice chat. If two players in a session have the same name, a four-digit number made from each player's identifier is shown after it. Their headsets also receive your player identifier, so that blocking works. Nothing about you is shown to anyone outside the session, with one exception: if you host, the title and description you gave your world, its icon and how many players are in it are shown to anyone who has its join code.</li>
+<li><strong>The host of a world you join.</strong> A session runs on the host's device: another player's headset, or a dedicated server that a player or community runs on their own computer. We do not run game servers, and we have no access to them. Your headset connects to the host's device, directly where your routers allow it; the host's device then learns your IP address, and yours learns the host's, as in any direct connection. The same happens when your game asks a server on your list whether it is online. The host's world keeps your character's progress in that world (what it owns, its creatures and where it was) under your player identifier, so that it is there when you come back. On a dedicated server, the owner and any add-ons the owner has installed can also see your username, your player identifier and which store your account is from, and an add-on can send them to other services the owner has chosen. The owner of a server is responsible for what their server does with them. A host can remove you from a session, and a host or a player who blocks you keeps your identifier and the name you had in a block list on their own device.</li>
 <li><strong>Meta, PICO and Valve.</strong> Your store account, the ownership check and anything you report through your headset's own system tools are handled by the store under its own privacy policy.</li>
 <li><strong>K-Gaming Network.</strong> The game does not send your data to us and we run no servers that receive it. As the game's developer we can look up and delete the record Epic keeps for the game in Epic's developer tools, and we do that only to carry out a request from you, such as deletion.</li>
 </ul>
